@@ -7,7 +7,7 @@ tags:
 - fange nombriliste
 ---
 
-{{< callout type="tip" text="Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue." >}}
+*Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue.*
 
 Récemment, je suis tombé sur une série de posts sur Bluesky de personnalités qui expliquaient qu’avoir lu *Harry Potter* était quelque chose qu’ils/elles regrettaient. Pour certains, qu’ils ne souhaitaient pas que leurs enfants ou d’autres personnes le lisent. Et après réflexion, bien que je comprenne, ce n’est pas quelque chose avec lequel je suis forcément d’accord. Je vais essayer d’expliquer pourquoi ci-dessous, tout en essayant d’avancer avec toutes les précautions nécessaires qui m’éviteront de me faire accuser de choses que je ne penserais pas. Exercice difficile, mais allons-y.
 

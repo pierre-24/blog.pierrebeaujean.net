@@ -73,7 +73,7 @@ The basic idea is very simple.
 We assume that the counter-ions form a rigid, compact layer at a fixed distance $x=d$ from the electrode surface. 
 This distance is generally taken to be the **distance of closest approach**, since short-range repulsive interactions, such as Pauli repulsion, prevent the ions from getting any closer to the electrode.
 
-In the region between the electrode ($x=0$) and the ion layer ($0<x<d$), there are no free charges in the solution. Therefore, $\rho(x)=0$, and the Poisson equation reduces to the one-dimensional **Laplace equation**:
+In the region between the electrode ($x=0$) and the ion layer ($0 < x < d$), there are no free charges in the solution. Therefore, $\rho(x)=0$, and the Poisson equation reduces to the one-dimensional **Laplace equation**:
 
 $$\frac{d^2\psi}{dx^2}=0.$$
 
@@ -369,7 +369,7 @@ The interface is divided along the spatial coordinate $x$, taken perpendicular t
 
    The IHP is the locus of the centers of **specifically adsorbed ions**. These ions are typically partially or completely desolvated and can interact directly with the metal through short-range chemical and non-electrostatic interactions. Because these interactions are not purely electrostatic, specifically adsorbed ions can, in principle, adsorb even when they have the same sign of charge as the electrode.
 
-   The region between the metal surface and the IHP, $0<x<x_{\mathrm{IHP}}$, also contains strongly oriented solvent molecules, particularly water dipoles.
+   The region between the metal surface and the IHP, $0< x < x_{\mathrm{IHP}}$, also contains strongly oriented solvent molecules, particularly water dipoles.
 
 2. **Outer Helmholtz Plane (OHP), at $x=x_{\mathrm{OHP}}$**.
 

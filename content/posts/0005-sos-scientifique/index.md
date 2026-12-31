@@ -7,7 +7,7 @@ tags:
 - fange nombriliste
 ---
 
-{{< callout type="tip" text="Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue." >}}
+*Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue.*
 
 
 ## Le malaise, mon malaise

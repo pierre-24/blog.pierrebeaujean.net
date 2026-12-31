@@ -7,7 +7,7 @@ tags:
 - fange nombriliste
 ---
 
-{{< callout type="tip" text="Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue." >}}
+*Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue.*
 
 Après avoir fini [mon précédent billet](../0005-sos-scientifique/) (d’ailleurs pas très clair, ce qui traduit bien ma confusion quant à ces sujets), je m’attendais à retourner ruminer mes réflexions pendant quelques mois.
 Et puis il s’est passé [ça](https://bsky.app/profile/agemoyen.bsky.social/post/3m4af45mbz22q) et [ça](https://bsky.app/profile/notabenemovies.bsky.social/post/3m4ditzzrys2g) (et d’autres trucs du même goût) :
