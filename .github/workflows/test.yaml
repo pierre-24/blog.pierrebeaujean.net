@@ -1,0 +1,45 @@
+name: Test build
+
+on:
+  pull_request:
+    branches: [ master ]
+
+# Default to bash
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # Build job
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GO_VERSION: 1.27.5
+      HUGO_VERSION: v0.173.2
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+      - name: Install go
+        run: |
+          # download & install
+          wget https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz -O ${{ runner.temp }}/go.tar.gz
+          sudo tar -C /usr/local -xzf ${{ runner.temp }}/go.tar.gz
+          # setup PATH
+          echo "/usr/local/go/bin" >> $GITHUB_PATH
+          echo "$HOME/go/bin" >> $GITHUB_PATH
+      - name: Install Hugo CLI
+        run: |
+          CGO_ENABLED=0 go install github.com/gohugoio/hugo@${HUGO_VERSION}
+      - name: Build with Hugo
+        env:
+          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
+          HUGO_ENVIRONMENT: production
+          TZ: Europe/Brussels
+        run: |
+          hugo --gc --minify
+          
+
+
