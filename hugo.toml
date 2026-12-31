@@ -1,26 +1,37 @@
 baseURL = 'https://blog.pierrebeaujean.net'
-languageCode = 'en-us'
 title = "Pierre Beaujean's blog"
-theme = 'archie'
+theme = 'beautifulhugo'
 copyright = "© Pierre Beaujean"
 
-paginate = 7
-
-# Code Highlight
-pygmentsstyle = "monokai"
-pygmentscodefences = true
-pygmentscodefencesguesssyntax = true
+paginate = 5
 
 [params]
 mode="toggle" # color-mode → light,dark,toggle or auto
-subtitle = "Quantum Chemistry, programming, random thoughts, & stuffs. *Des fois en français*."
-katex = true # enable KaTeX support
+subtitle = "Quantum Chemistry, programming, random thoughts, & stuffs, des fois en français."
+socialShare = true
+rss = true
+mathEngine = "katex"
 
+[Params.author]
+name = "Pierre Beaujean"
+website = "https://pierrebeaujean.net"
+email = "pierreb24@gmail.com"
+github = "pierre-24"
+bluesky = "pierrebeaujean.eurosky.social"
+orcid = "0000-0003-3723-3257"
+googlescholar = "6SPNktQAAAAJ"
 
-[[params.social]]
-name = "GitHub"
-icon = "github"
-url = "https://github.com/pierre-24/"
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]'], ['$$', '$$']]
+inline = [['$', '$']]
+
+[markup.highlight]
+  noClasses = false
+
+[markup.goldmark.parser.attribute]
+  block = true
 
 [[menu.main]]
 name = "All posts"

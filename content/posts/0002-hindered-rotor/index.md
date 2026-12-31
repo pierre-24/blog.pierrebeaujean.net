@@ -97,7 +97,7 @@ The rotational potential $V(\theta)$ can be determined using one of the followin
 
 In Gaussian 16, relaxed scans can be performed using [Generalized Internal Coordinates](https://gaussian.com/gic/) (GIC) with a command like the following:
 
-```txt
+```text
 #P wB97XD/6-311G* opt geom=(ModRedundant,GIC)
 
 Scan over 120° around the C-C bond, by step of 10°.

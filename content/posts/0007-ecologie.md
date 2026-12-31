@@ -7,7 +7,7 @@ tags:
 - fange nombriliste
 ---
 
-{{< callout type="tip" text="Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue." >}}
+*Ceci est un post de la catégorie 'fange nombriliste', ou j'essaye d'explorer des thématiques politiques qui m'animent. Toute critique (constructive) est la bienvenue.*
 
 Avec la canicule de fin juin 2026 ([la plus chaude jamais observée en Belgique](https://www.rtbf.be/article/avertissement-rouge-annulations-et-causes-tout-savoir-sur-la-vague-de-chaleur-historique-11747798)... [Et à d'autres endroits](https://fr.wikipedia.org/wiki/Canicules_de_2026_en_Europe#Juin_2026_(deuxi%C3%A8me_canicule))... Pour le moment), tout le monde y est allé de son petit commentaire sur la situation actuelle.
 Voici le mien.
